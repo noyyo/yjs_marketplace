@@ -1,0 +1,13 @@
+{
+  "name": "yjs_marketplace",
+  "owner": {
+    "name": "noyyo"
+  },
+  "plugins": [
+    {
+      "name": "my-code",
+      "source": "./plugins/my-code",
+      "description": "프로젝트 구조 분석(analyze) / 맥락 적재(load) / 구현 워크플로우(ask) 스킬"
+    }
+  ]
+}
